@@ -3,7 +3,7 @@ spring:
     host: smtp.gmail.com
     port: 587
     username: dhruvpachauri28@gmail.com
-    password: igln yarn jqdb ctob
+    password: 
 
     properties:
       mail:
@@ -43,9 +43,9 @@ jwt:
   expiration: 86400000
 
 cloudinary:
-  cloud-name: decs3xo1h
-  api-key: 122779384226798
-  api-secret: wrkc2sVegNySJOQknEiAYue_bRc
+  cloud-name:
+  api-key: 
+  api-secret: 
 
 server:
   port: 8080
